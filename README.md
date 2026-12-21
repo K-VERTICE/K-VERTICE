@@ -2,7 +2,7 @@
 
 Software, automação com IA, PWA e infraestrutura para operações enxutas — de Cascavel/PR, remoto.
 
-**Presença pública:** [krypta.online](https://krypta.online) · **Fundador:** [Gustavo Vitória de Camargo](https://github.com/chatgustavo7-ui) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
+**Presença pública:** [krypta.online](https://krypta.online) · **Fundador:** [Gustavo Vitória de Camargo](https://github.com/chatgustavo7-ui) · [LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427) · [Portfólio/CV do fundador](https://gvcgroup.xyz)
 
 ## Foco atual
 
@@ -24,6 +24,9 @@ Com agentes de IA trabalhando sob aprovação humana: gasto, publicação e envi
 
 - [krypta-barber](https://github.com/chatgustavo7-ui/krypta-barber) — SaaS multi-tenant para barbearias (Next.js, TypeScript, PostgreSQL com RLS, Prisma, Mercado Pago, PWA)
 - [nf-erp-matcher](https://github.com/chatgustavo7-ui/nf-erp-matcher) — casamento de itens de NF com ERP, trava determinística antes de similaridade de texto (Python)
+
+- **VagaViva** — MVP de agenda clínica com confirmação WhatsApp, lista de espera e recuperação de vaga (piloto em validação)
+- **Precifica Autônomo** — PWA offline de precificação para autônomos
 
 ## Repositórios
 

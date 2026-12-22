@@ -49,6 +49,10 @@ The repositories in this account are private. Our open code lives on the founder
 
 **Get in touch:** [krypta.online](https://krypta.online) · [Founder's LinkedIn](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
 
+### Founder certifications
+
+- [OpenAI Academy — Agents and Workflows](https://oaiacademy.credential.net/9bd7a9ff-57c8-4eb1-a7bc-90a8112612f5) · Gustavo Vitória de Camargo · Issued December 22, 2026
+
 </details>
 
 <details>
@@ -94,6 +98,10 @@ Los repositorios de esta cuenta son privados. El código abierto está en el per
 
 **Contacto:** [krypta.online](https://krypta.online) · [LinkedIn del fundador](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
 
+### Certificaciones del fundador
+
+- [OpenAI Academy — Agents and Workflows](https://oaiacademy.credential.net/9bd7a9ff-57c8-4eb1-a7bc-90a8112612f5) · Gustavo Vitória de Camargo · Emitido el 22 de diciembre de 2026
+
 </details>
 
 <details open>
@@ -138,5 +146,10 @@ Encontra no cadastro o item que veio na nota, conferindo a medida antes da semel
 Os repositórios desta conta são privados. O código aberto fica no perfil do fundador, [Gustavo Vitória de Camargo](https://github.com/chatgustavo7-ui).
 
 **Fale com a gente:** [krypta.online](https://krypta.online) · [LinkedIn do fundador](https://www.linkedin.com/in/gustavo-vitoria-de-camargo-0922a6427)
+
+
+### Certificados do fundador
+
+- [OpenAI Academy — Agents and Workflows](https://oaiacademy.credential.net/9bd7a9ff-57c8-4eb1-a7bc-90a8112612f5) · Gustavo Vitória de Camargo · Emitido em 22/12/2026
 
 </details>

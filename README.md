@@ -20,11 +20,10 @@ Com agentes de IA trabalhando sob aprovação humana: gasto, publicação e envi
 - **Tracking honesto** — clique não é venda; decisão por venda aprovada, com premissa aberta
 - **Motion design** — criativo animado com benchmark de segmento e QA frame a frame
 
-## Projeto público de referência
+## Projetos públicos de referência
 
 - [krypta-barber](https://github.com/chatgustavo7-ui/krypta-barber) — SaaS multi-tenant para barbearias (Next.js, TypeScript, PostgreSQL com RLS, Prisma, Mercado Pago, PWA)
 - [nf-erp-matcher](https://github.com/chatgustavo7-ui/nf-erp-matcher) — casamento de itens de NF com ERP, trava determinística antes de similaridade de texto (Python)
-
 - **VagaViva** — MVP de agenda clínica com confirmação WhatsApp, lista de espera e recuperação de vaga (piloto em validação)
 - **Precifica Autônomo** — PWA offline de precificação para autônomos
 
